@@ -21,7 +21,10 @@ export function FloorPlan() {
   const { section, floor, setFloor, openApartment, statusOf, matches, selected } = useAlbum();
   const [hover, setHover] = useState<number | null>(null);
   const spots = hotspotsFor(section);
-  const plan = section === 1 ? "/plans/floor-block1.png" : "/plans/floor-block2.png";
+  const plan =
+    section === 1
+      ? `${import.meta.env.BASE_URL}plans/floor-block1.png`
+      : `${import.meta.env.BASE_URL}plans/floor-block2.png`;
 
   return (
     <div className="space-y-4">

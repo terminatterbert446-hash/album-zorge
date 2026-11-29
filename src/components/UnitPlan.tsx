@@ -7,7 +7,7 @@ function planSrc(apt: Apartment) {
       (apt.section === 2 && apt.floor >= 9 && apt.floor <= 15));
   const prefix = enlarged ? `b${apt.section}x` : `b${apt.section}`;
   const position = String(apt.position).padStart(2, "0");
-  return `/plans/units/${prefix}-${position}.png`;
+  return `${import.meta.env.BASE_URL}plans/units/${prefix}-${position}.png`;
 }
 
 export function UnitPlan({ apt }: { apt: Apartment }) {
